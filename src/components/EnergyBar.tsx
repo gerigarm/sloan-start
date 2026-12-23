@@ -99,7 +99,7 @@ const EnergyBar = () => {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed top-14 left-0 right-0 z-40 overflow-hidden"
+            className="sticky top-0 z-40 overflow-hidden"
           >
             <div className="bg-card border-b border-border shadow-[var(--shadow-elevated)]">
               <div className="max-w-xl mx-auto px-4 py-4 space-y-3">
